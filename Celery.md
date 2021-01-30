@@ -1,9 +1,5 @@
 Lightweight wiki outlining some use cases for Celery to asynchronously handle tasks and distribute work across threads and machines. 
 
-## Related
-
-https://github.com/climateconnect/climateconnect/issues/419
-
 ## Use cases
 
 1. Adding a user to the newsletter subscription list on sign up
@@ -12,3 +8,7 @@ https://github.com/climateconnect/climateconnect/issues/419
 1. We can also leverage Celery for cron jobs (i.e. Periodic tasks)
 1. We can use Celery for queuing mechanism (Like: AWS Simple Queue Service)
 
+## Related
+
+- https://github.com/climateconnect/climateconnect/issues/419
+- https://github.com/climateconnect/climateconnect/pull/455
