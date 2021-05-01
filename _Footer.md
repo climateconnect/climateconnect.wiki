@@ -1,2 +1,1 @@
---- 
-Custom footer.
+Join the Slack for the most up to date.
