@@ -1,2 +1,1 @@
-Codebase 
-- [FE code guidelines]() 
+- [FE code guidelines](https://github.com/climateconnect/climateconnect/wiki/Frontend-Code-Style-Guide) 
