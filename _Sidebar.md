@@ -1,2 +1,2 @@
 - [Releasing](https://github.com/climateconnect/climateconnect/wiki/Releasing) 
-- [User interface](https://github.com/climateconnect/climateconnect/wiki/Frontend-Code-Style-Guide) 
+- [User interface](https://github.com/climateconnect/climateconnect/wiki/User-interface) 
