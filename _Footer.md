@@ -1,1 +1,1 @@
-Join the Slack for the most up to date.
+Join the [Slack](https://climateconnect.slack.com/archives/CPZPNBVKR) for the most up to date discussion on Climate Connect work.
