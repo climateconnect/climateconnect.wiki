@@ -5,7 +5,7 @@ _As with everything, these are evergreen pragmatic rules and should be taken wit
 - Designing and implementing accessibly 
 
 ## Code guidelines
-List of high level codebase guidelines to follow when working on the frontend (FE) portion of Climate Connect. This should document anything that's external to our already opinionated linting and formatting rules.
+List of high level codebase guidelines to follow when working on the frontend (FE) portion of Climate Connect. This should document anything that's external to our already opinionated linting and formatting rules (e.g. https://prettier.io/docs/en/option-philosophy.html). 
 
 * Alphabetize props when possible
 * Delineate relative and 3rd party imports with a new line or space
