@@ -11,6 +11,7 @@ List of high level codebase guidelines to follow when working on the frontend (F
 * Delineate relative and 3rd party imports with a new line or space
 * Ensure all text is added to `frontend/public/texts...` so that translations can be added for German
 * Prefer newlines for `if` and `else` blocks over same line 
+* When introducing new elements or components try to always use [Material UI](https://v4.mui.com/) components where possible for consistency. This also allows you to easily use spacing, colors, ... from our [theme](https://github.com/climateconnect/climateconnect/blob/master/frontend/src/themes/theme.js) and the [Material UI default theme](https://v4.mui.com/customization/default-theme/#default-theme) where we didn't override it. Watch out when working with the docs, we are still on V4!
 
 ### React-specific
 * `<>` over `React.Fragment`
