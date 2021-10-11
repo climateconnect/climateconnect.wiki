@@ -1,2 +1,0 @@
-- [Releasing](https://github.com/climateconnect/climateconnect/wiki/Releasing) 
-- [User interface](https://github.com/climateconnect/climateconnect/wiki/User-interface) 
